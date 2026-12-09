@@ -8,5 +8,10 @@
     "synced_tag": "v6.1.2",
     "synced_commit": "2252a14e810aa9b85c2d560bd7070c802206ecf6",
     "archived": false
+  },
+  "build": {
+    "package_manager": "yarn@1.22",
+    "node_version": "24",
+    "script": "build"
   }
 }
