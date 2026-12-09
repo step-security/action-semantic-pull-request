@@ -12,8 +12,8 @@ const mocks = vi.hoisted(() => ({
   }
 }));
 
-vi.mock('@actions/core', () => mocks.core);
-vi.mock('@actions/github', () => mocks.github);
+vi.mock('@actions/core', () => ({default: mocks.core}));
+vi.mock('@actions/github', () => ({default: mocks.github}));
 
 const contextPullRequest = {
   number: 1,
