@@ -5,8 +5,8 @@
   "action_type": "node",
   "upstream": {
     "repository": "amannn/action-semantic-pull-request",
-    "synced_tag": "v6.1.2",
-    "synced_commit": "2252a14e810aa9b85c2d560bd7070c802206ecf6",
+    "synced_tag": "v6.1.4",
+    "synced_commit": "66e72920af32222769c386d81f89656ebcb6d6d5",
     "archived": false
   },
   "build": {
