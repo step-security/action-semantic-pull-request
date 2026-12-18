@@ -1,4 +1,0 @@
-[[IgnoredVulns]]
-id = "GHSA-vfj7-8cjw-p6xm"
-reason = "braces is a dev dependency and is not used at runtime"
-
